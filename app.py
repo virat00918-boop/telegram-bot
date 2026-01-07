@@ -5,7 +5,7 @@ import os
 TOKEN = os.getenv("BOT_TOKEN")
 API_URL = f"https://api.telegram.org/bot{TOKEN}"
 
-app = Flask(name)
+app = Flask(__name__)
 
 @app.route("/", methods=["GET"])
 def home():
